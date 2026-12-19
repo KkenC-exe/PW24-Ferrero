@@ -1,0 +1,3 @@
+# Dipendenze per sviluppo e test: include quelle dell'applicazione.
+-r requirements.txt
+pytest==9.1.1
